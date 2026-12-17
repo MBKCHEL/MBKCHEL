@@ -14,4 +14,9 @@
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MBKCHEL&theme=tokyonight" width="50%" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MBKCHEL&theme=tokyonight" width="49%" />
 </p>
+
+---
+
+# My rice:
+<img width="1920" height="1080" alt="2026-12-17_11-08-41" src="https://github.com/user-attachments/assets/2979ef49-47a4-4dc2-a37d-04245ea3c24f" />
 </div>
